@@ -1,0 +1,131 @@
+@import url("reset.css");
+@import url("root.css");
+@import url("presets.css");
+@import url("medias.css");
+
+.musics-section {
+    display: flex;
+    overflow-x: hidden;
+    padding: 25px;
+    flex-wrap: nowrap;
+    width: 100%;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    max-width: 100%;
+    position: relative;  
+    border-radius: 20px;
+    transition: 0.3s ease-in-out;
+
+}
+
+.content-section {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+}
+
+.musics-section::-webkit-scrollbar {
+    display: none;
+}
+
+.title-musics {
+    white-space: nowrap;
+    font-size: 27px;
+}
+
+
+.artistis-grid,
+.albums-grid {
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px 0;
+    margin-top: 20px;
+    
+    gap: 30px;
+    width: max-content;
+    transition: 0.3s ease-in-out;
+}
+
+
+.music-text-secondary {
+    font-size: 13px;
+}
+
+.artistis-photos,
+.albums-photos {
+    transition: 0.3s ease-in-out;
+}
+
+.artistis_card,
+.albums-card {
+    display: flex;
+    flex-direction: column;
+    max-width: 160px;
+    width: 160px;
+    flex: 0 0 auto;
+}
+
+.albums-photos:active,
+.artistis-photos:active {
+    background-color: var(--background-bg);
+    padding: 10px 15px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.artistis-photos:active {
+    border-radius: 10px;
+}
+
+.albums-grid p {
+    font-size: 13px;
+}
+
+.artistis-grid img {
+    border-radius: 50%;
+}
+
+.albums-grid img {
+    border-radius: 15px;
+}
+
+.primary-section {
+    display: flex;
+    align-items: flex-start;
+}
+
+
+.albums-photos-search,
+.artistis-photos-search {
+
+    width: 100%;
+    max-width: 120px;
+    border-radius: 10px;
+}
+
+.album-search-title,
+.artistis-search-title {
+    font-size: 13px;
+    width: 100%;
+    max-width: 150px;
+}
+
+
+.album-search-text,
+.artistis-search-text {
+    font-size: 11px;
+}
+
+.albums-search,
+.artistis-search {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.albums-search-div,
+.artistis-search-div {
+    background-color: var(--background-section-bg);
+    padding-top: 10px;
+    border-radius: 10px;
+}
